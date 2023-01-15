@@ -1,4 +1,4 @@
-# 프로젝트 마일스톤
+# [프로젝트 마일스톤](https://github.com/f-lab-edu/SSKA/milestones)
 
 ### <u>phase 1</u>
 
