@@ -1,1 +1,1 @@
-SKKA 프로젝트 입니다.
+SKKA 프로젝트 입니다. Made by Tae Woong Jung, Carrey
