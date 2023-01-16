@@ -4,14 +4,14 @@
 ### <u>phase 1</u>
 
 - **프로젝트 세팅**
-   - 문서작업(UseCasem ProtoType, Branch Strategy 등)
-   - Issue Template, Pull Request Template 적용
-   - CI 적용
-   - Docker compose 적용
-   - 테스트용 H2 DB 적용
-   - Fixture 적용
-   - Flyway 적용
-   - JPA 적용
+  - 문서작업(UseCasem ProtoType, Branch Strategy 등)
+  - Issue Template, Pull Request Template 적용
+  - CI 적용
+  - Docker compose 적용
+  - 테스트용 H2 DB 적용
+  - Fixture 적용
+  - Flyway 적용
+  - JPA 적용
 
 <br>
 
