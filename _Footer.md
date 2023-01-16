@@ -1,1 +1,1 @@
-SKKA 프로젝트 입니다. Made by [Tae Woong Jung](https://github.com/Taewoongjung), [[Mentor] Carrey](https://github.com/jaehun2841)
+SKKA 프로젝트 입니다.  Made by [Tae Woong Jung](https://github.com/Taewoongjung), [[Mentor] Carrey](https://github.com/jaehun2841)
