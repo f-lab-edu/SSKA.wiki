@@ -8,6 +8,8 @@
 - H2 *(v.2.1.214)*
 - Docker *(v.20.10.8)*
 
+<br>
+
 # [프로젝트 마일스톤](https://github.com/f-lab-edu/SSKA/milestones)
 
 ### <u>phase 1</u>
